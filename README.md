@@ -1,4 +1,4 @@
-# sivanantham.in
+# sivanantham.com
 
 Source for my personal site, served by GitHub Pages.
 
